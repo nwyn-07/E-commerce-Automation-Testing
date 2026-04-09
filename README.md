@@ -18,6 +18,8 @@ Framework: Robot Framework
 Library: SeleniumLibrary
 
 Reporting: Built-in Robot Framework HTML Reports
+
+
 📂 Project Structure
 
 LIKEFOOD/
@@ -38,6 +40,8 @@ LIKEFOOD/
     ├── requirements.txt
     ├── run_tests.bat
     └── run_tests.ps1
+
+    
 ## 📊 Test Results
 Below is the execution summary for the latest test run. 
 Total Test Cases: 40 | Passed: 36 | Failed: 4 (Documented as valid bugs)
